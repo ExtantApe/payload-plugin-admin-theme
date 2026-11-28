@@ -13,6 +13,14 @@ Admin theme for Payload: Bold or Quiet, light or dark, by swapping Payload's col
 - Check every text and background pair for WCAG AA contrast with a script, and test it in a running admin before the first release.
 - Work on its own, with optional pairing for apps that already have a color theme or role-based looks.
 
+## On its own, and with others
+
+Nothing is built yet, so this is the plan.
+
+**On its own:** it's planned to need only Payload.
+
+**Color Theory:** planned to pair through an optional adapter, for sites that already set their colors with Color Theory. Admin Theme's core won't depend on Color Theory.
+
 ## License
 
 [MIT](LICENSE). Copyright (c) 2026 EXTANT APE.
